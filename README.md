@@ -86,7 +86,7 @@ https://github.com/lbalazscs/Pixelitor/blob/master/src/main/java/com/bric/geom/T
 https://github.com/pwlam09/FYP/blob/master/src/main/java/com/bric/geom/TransformUtils.java  
 https://github.com/weimingtom/triangletest/tree/master/vendor  
 
-## About PV3D
+## About PV3D (PaperVision3d) The Oldest version source code reading  
 * Classes
 ```
 cameras
@@ -131,7 +131,7 @@ Papervison3D
 
 http://www.flashandflex.com/html/AS3D/PV3D_1185.html
 ```
-* 中文总结
+* 中文总结, 不完整, 可能本来我就没有写完
 ```
 一、分类概览
 1、与贴图无关的（线框）几何运算
@@ -218,5 +218,6 @@ http://www.flashandflex.com/html/AS3D/PV3D_1185.html
 * 三维静态数据大量使用数组
 
 2. 数学运算
-* 
+* (TODO)
+(本文结束, 可能我以前就没有写完)
 ```
