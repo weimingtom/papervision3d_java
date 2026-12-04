@@ -19,7 +19,7 @@ https://github.com/weimingtom/papervision3d_java/blob/master/vendor/etc/Papervis
 https://github.com/weimingtom/papervision3d_java/blob/master/vendor/etc/Flash3d_pv3d_2.0.0.rar  
 * The Examples of Newer version:    
 https://github.com/weimingtom/papervision3d_java/tree/master/vendor/etc   
-* The complete source of the oldest version of pv3d:  
+* The complete source of the newer version (Papervision3D 2.0.0 March 12th, 2009) of pv3d:  
 https://github.com/weimingtom/papervision3d_java/blob/master/vendor/pv3d.7z   
 * The history of my mod of the oldest version of pv3d:  
 https://github.com/weimingtom/papervision3d_java/blob/master/vendor/pv3d2.7z  
