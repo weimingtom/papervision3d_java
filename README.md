@@ -11,8 +11,18 @@ public void endFill() {}
 * org.papervision3d.Papervision3D  
 static public boolean VERBOSE = false;  
 
-## NOTE: 
-This is based on **VERY OLD** version of papervision3d.  
+## Vendor, NOTE: 
+* This is based on **VERY OLD** version of papervision3d.  
+Papervision3D Beta RC1 01.02.07, 2026-2027, see https://github.com/weimingtom/papervision3d_java/blob/master/pv3d2/src/org/papervision3d/Papervision3D.as#L12   
+* The newer versions of papervision3d:  
+https://github.com/weimingtom/papervision3d_java/blob/master/vendor/etc/Papervision3D_2.1.932.zip  
+https://github.com/weimingtom/papervision3d_java/blob/master/vendor/etc/Flash3d_pv3d_2.0.0.rar  
+* The Examples of Newer version:    
+https://github.com/weimingtom/papervision3d_java/tree/master/vendor/etc   
+* The complete source of the oldest version of pv3d:  
+https://github.com/weimingtom/papervision3d_java/blob/master/vendor/pv3d.7z   
+* The history of my mod of the oldest version of pv3d:  
+https://github.com/weimingtom/papervision3d_java/blob/master/vendor/pv3d2.7z  
 
 ## References / Dependencies:  
 * papervision3d  
