@@ -11,8 +11,8 @@ public void endFill() {}
 * org.papervision3d.Papervision3D  
 static public boolean VERBOSE = false;  
 
-## Vendor, NOTE: 
-* This is based on **VERY OLD** version of papervision3d.  
+## Vendor and Original Files 
+* NOTE: This is based on **VERY OLD** version of papervision3d.  
 Papervision3D Beta RC1 01.02.07, 2026-2027, see  
 https://github.com/weimingtom/papervision3d_java/blob/master/pv3d2/src/org/papervision3d/Papervision3D.as#L12   
 If you want to get the original files, see   
