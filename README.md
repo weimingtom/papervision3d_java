@@ -13,7 +13,7 @@ static public boolean VERBOSE = false;
 
 ## Vendor and Original Files 
 * NOTE: This is based on **VERY OLD** version of papervision3d. (or The Oldest Version in the googlecode svn repo)       
-Papervision3D Beta RC1 01.02.07, 2026-2027, see  
+Papervision3D Beta RC1 01.02.07, 2006-2007, see  
 https://github.com/weimingtom/papervision3d_java/blob/master/pv3d2/src/org/papervision3d/Papervision3D.as#L12   
 If you want to get the original files, see   
 https://github.com/weimingtom/papervision3d/tree/ba6ae463a6fab92cf821c2573b8aa2c1a34db541  
