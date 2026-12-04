@@ -4,12 +4,18 @@ Play with papervision3d (pv3d) on java awt. JUST FOR FUN (?)
 ## Main Entry and Status  
 * org.papervision3d.example.ExampleTransformationRotate  
 Status: done    
+https://github.com/weimingtom/papervision3d_java/blob/master/pv3d2/src/org/papervision3d/example/ExampleTransformationRotate.as  
+https://github.com/weimingtom/papervision3d_java/blob/master/pv3d/src/org/papervision3d/example/ExampleTransformationRotate.java  
 
 ## Key Code  
 * flash.display.Graphics  
 public void endFill() {}   
+https://github.com/weimingtom/papervision3d_java/blob/master/pv3d/src/flash/display/Graphics.java#L119  
+
 * org.papervision3d.Papervision3D  
 static public boolean VERBOSE = false;  
+https://github.com/weimingtom/papervision3d_java/blob/master/pv3d2/src/org/papervision3d/Papervision3D.as#L16  
+https://github.com/weimingtom/papervision3d_java/blob/master/pv3d/src/org/papervision3d/Papervision3D.java#L15  
 
 ## Vendor and Original Files 
 * NOTE: This is based on **VERY OLD** version of papervision3d. (or The Oldest Version in the googlecode svn repo)       
